@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{ECF4FA84-C768-45E8-BD51-14D54F07BB20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelSqlSync.Core", "src\ExcelSqlSync.Core\ExcelSqlSync.Core.csproj", "{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelSqlSync.Cli", "src\ExcelSqlSync.Cli\ExcelSqlSync.Cli.csproj", "{D42E247B-0CCC-426A-83AB-EA520186280B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{070A810F-7CFC-40B2-8DEB-2D6E8851B9CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelSqlSync.Tests", "tests\ExcelSqlSync.Tests\ExcelSqlSync.Tests.csproj", "{25A1B8DF-897B-49CD-BEC9-8CF196D50895}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelSqlSync.App", "src\ExcelSqlSync.App\ExcelSqlSync.App.csproj", "{40671E85-3FAD-400B-A1D9-512C4BB32321}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D42E247B-0CCC-426A-83AB-EA520186280B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D42E247B-0CCC-426A-83AB-EA520186280B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D42E247B-0CCC-426A-83AB-EA520186280B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D42E247B-0CCC-426A-83AB-EA520186280B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25A1B8DF-897B-49CD-BEC9-8CF196D50895}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25A1B8DF-897B-49CD-BEC9-8CF196D50895}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25A1B8DF-897B-49CD-BEC9-8CF196D50895}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25A1B8DF-897B-49CD-BEC9-8CF196D50895}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40671E85-3FAD-400B-A1D9-512C4BB32321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40671E85-3FAD-400B-A1D9-512C4BB32321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40671E85-3FAD-400B-A1D9-512C4BB32321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40671E85-3FAD-400B-A1D9-512C4BB32321}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{16B5822F-5CFD-40A2-A31C-FBAE727DEAB6} = {ECF4FA84-C768-45E8-BD51-14D54F07BB20}
+		{D42E247B-0CCC-426A-83AB-EA520186280B} = {ECF4FA84-C768-45E8-BD51-14D54F07BB20}
+		{25A1B8DF-897B-49CD-BEC9-8CF196D50895} = {070A810F-7CFC-40B2-8DEB-2D6E8851B9CD}
+		{40671E85-3FAD-400B-A1D9-512C4BB32321} = {ECF4FA84-C768-45E8-BD51-14D54F07BB20}
+	EndGlobalSection
+EndGlobal
