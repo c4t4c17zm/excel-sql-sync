@@ -1,0 +1,25 @@
+{
+  "ExcelFilePath": "demo_products.xlsx",
+  "WorksheetName": "Товары",
+  "HeaderRow": 1,
+  "ConnectionString": "Server=(localdb)\\MSSQLLocalDB;Database=ExcelSqlSyncDemo;Integrated Security=true;TrustServerCertificate=true",
+  "TableName": "dbo.Products",
+  "Mappings": [
+    { "ExcelColumn": "Артикул", "SqlColumn": "Sku", "IsKey": true },
+    { "ExcelColumn": "Наименование", "SqlColumn": "Name", "IsKey": false },
+    { "ExcelColumn": "Категория", "SqlColumn": "Category", "IsKey": false },
+    { "ExcelColumn": "Цена", "SqlColumn": "Price", "IsKey": false },
+    { "ExcelColumn": "Остаток", "SqlColumn": "Quantity", "IsKey": false },
+    { "ExcelColumn": "Активен", "SqlColumn": "IsActive", "IsKey": false },
+    { "ExcelColumn": "Дата обновления", "SqlColumn": "UpdatedAt", "IsKey": false }
+  ],
+  "Mode": "ExcelToSql",
+  "ConflictWinner": "Excel",
+  "AbortOnDataError": false,
+  "CommandTimeoutSeconds": 60,
+  "LogDirectory": "logs",
+  "Schedule": {
+    "Enabled": false,
+    "IntervalMinutes": 60
+  }
+}
